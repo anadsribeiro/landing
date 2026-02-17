@@ -1,0 +1,39 @@
+.card-white {
+  background: #fdfaf5;
+  padding: 40px 20px;
+  border-radius: 12px;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+  flex: 1;
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+
+.cards {
+  display: flex;
+  justify-content: space-between;
+  align-items: stretch;
+  gap: 20px;
+  padding: 50px 0;
+}
+
+.card-white {
+  background: white;
+  padding: 40px 20px;
+  border-radius: 12px;
+  box-shadow: 0 8px 16px rgba(0,0,0,0.05);
+  flex: 1;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.3s ease;
+}
+
+.card-white:hover {
+  transform: translateY(-5px);
+}
+
+.card-white i {
+  font-size: 48px;
+  color: #164463;
+  margin-bottom: 20px;
+}

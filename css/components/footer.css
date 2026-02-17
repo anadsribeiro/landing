@@ -1,0 +1,24 @@
+.footer {
+  background-color: #f1f1f1;
+  padding: 40px 0;
+  text-align: center;
+}
+
+.footer-links {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  margin-bottom: 15px;
+}
+
+.footer-links a {
+  color: #164463;
+  font-size: 32px;
+  text-decoration: none;
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.footer-links a:hover {
+  color: #0077b5;         
+  transform: scale(1.1);
+}

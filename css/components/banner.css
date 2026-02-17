@@ -1,0 +1,18 @@
+.banner {
+  background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('../../images/sufyan-dhvQAHkt89Y-unsplash.jpg');
+  background-size: cover;
+  background-position: center;
+  padding: 150px 0;
+  color: white;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.banner h1 {
+  font-size: 50px;
+  margin: 0 0 16px 0;
+  color: #ffffff;
+}
